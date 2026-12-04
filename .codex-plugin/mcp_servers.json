@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "directcase": {
+    "dc": {
       "url": "https://mcp.directcase.ai/"
     }
   }

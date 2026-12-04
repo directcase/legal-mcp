@@ -64,7 +64,7 @@ agy plugin install https://github.com/directcase/legal-mcp
 ```
 codex plugin marketplace add directcase/legal-mcp
 codex plugin add directcase-legal-search@directcase
-codex mcp login directcase
+codex mcp login dc
 ```
 
 The last command opens the DirectCase sign-in in your browser. To add only the
